@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Architect Cards</title>
+  <meta name="description" content="Study app for the Claude Certified Architect – Professional prep course: practice questions, concept cards and a glossary.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='6' width='20' height='22' rx='3' fill='%230f766e'/%3E%3Crect x='8' y='3' width='20' height='22' rx='3' fill='%2314b8a6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/quiz">Architect&nbsp;Cards</a>
+      <nav class="tabs" aria-label="Sections">
+        <a href="#/quiz" data-tab="quiz">Quiz</a>
+        <a href="#/concepts" data-tab="concepts">Concepts</a>
+        <a href="#/terms" data-tab="terms">Terms</a>
+      </nav>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+    </div>
+  </header>
+
+  <main id="app" class="container" tabindex="-1"></main>
+
+  <footer class="footer container">
+    Study aid for the Claude Certified Architect – Professional prep course. Unofficial; content summarized from personal course notes.
+  </footer>
+
+  <script src="data/questions.js"></script>
+  <script src="data/concepts.js"></script>
+  <script src="data/terms.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/concepts.js"></script>
+  <script src="js/terms.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
