@@ -1,6 +1,10 @@
 # Architect Cards
 
-A small study app for the *Claude Certified Architect – Professional* prep course. It has three screens:
+A small study app for the [*Claude Certified Architect – Professional*](https://anthropic-partners.skilljar.com/path/claude-certified-architect-professional) prep course.
+
+> **Not an official Anthropic app.** This is an independent study aid. It isn't made, endorsed or reviewed by Anthropic, and the questions aren't real exam questions.
+
+It has three screens:
 
 - **Quiz** – 100 multiple-choice questions (easy / medium / hard) with explanations. You can filter by module and difficulty. Practice mode shows feedback after each answer; exam mode is timed and shows results at the end. You can retry the questions you missed.
 - **Concepts** – 39 expandable cards with the frameworks, tables and decision rules from each module.

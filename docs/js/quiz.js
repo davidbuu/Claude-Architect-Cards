@@ -32,6 +32,7 @@ window.Quiz = (() => {
         <div class="course-name">Claude Certified Architect – Professional</div>
         <p>Everything here – questions, concepts and terms – covers the five modules of Anthropic's
           <em>Claude Certified Architect – Professional</em> prep course.</p>
+        <p class="disclaimer"><strong>Not an official Anthropic app.</strong> This is an independent study aid. It isn't made, endorsed or reviewed by Anthropic, and the questions aren't real exam questions.</p>
         <a class="btn" href="${CONFIG.courseUrl}" target="_blank" rel="noopener">Open the course on Skilljar ↗</a>
       </div>
       <h1>Practice questions</h1>
