@@ -27,6 +27,13 @@ window.Quiz = (() => {
       `<button type="button" class="chip" data-group="${group}" data-value="${value}" aria-pressed="${on}">${label}</button>`;
 
     root.innerHTML = `
+      <div class="course-banner">
+        <div class="course-eyebrow">Study companion</div>
+        <div class="course-name">Claude Certified Architect – Professional</div>
+        <p>Everything here – questions, concepts and terms – covers the five modules of Anthropic's
+          <em>Claude Certified Architect – Professional</em> prep course.</p>
+        <a class="btn" href="${CONFIG.courseUrl}" target="_blank" rel="noopener">Open the course on Skilljar ↗</a>
+      </div>
       <h1>Practice questions</h1>
       <p class="muted">${window.QUESTIONS.length} questions across five modules, rated easy, medium and hard.</p>
       <div class="card">
