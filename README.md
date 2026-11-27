@@ -1,4 +1,4 @@
-# Architect Cards
+# Claude Architect Cards
 
 A small study app for the [*Claude Certified Architect – Professional*](https://anthropic-partners.skilljar.com/path/claude-certified-architect-professional) prep course.
 
