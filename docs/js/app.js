@@ -1,11 +1,13 @@
 // Hash router, tab state and theme toggle.
 (() => {
   const app = document.getElementById("app");
-  const screens = { quiz: Quiz, concepts: Concepts, terms: Terms };
+  const screens = { practice: Practice, concepts: Concepts, terms: Terms };
+  const aliases = { quiz: "practice", exams: "practice" }; // old links
 
   function route() {
     const name = (location.hash.match(/^#\/(\w+)/) || [])[1];
-    const key = screens[name] ? name : "quiz";
+    if (aliases[name]) { location.replace("#/" + aliases[name]); return; }
+    const key = screens[name] ? name : "practice";
     document.querySelectorAll(".tabs a").forEach(a => {
       if (a.dataset.tab === key) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
@@ -15,7 +17,7 @@
 
   document.addEventListener("keydown", e => {
     if (e.target.matches("input, textarea")) return;
-    if ((location.hash || "#/quiz").startsWith("#/quiz")) Quiz.onKey(e);
+    if ((location.hash || "#/practice").startsWith("#/practice")) Practice.onKey(e);
   });
 
   // Theme: saved choice wins, otherwise follow the system.

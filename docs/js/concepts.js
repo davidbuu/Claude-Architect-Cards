@@ -9,7 +9,7 @@ window.Concepts = (() => {
     const mods = Object.keys(U.MODULES);
     root.innerHTML = `
       <h1>Concepts</h1>
-      <p class="muted">${window.CONCEPTS.length} cards with the frameworks, tables and decision rules from each module. Tap a card to open it.</p>
+      <p class="muted">${window.CONCEPTS.length} cards with the frameworks, tables and decision rules from each module of the Architect – Professional course. Tap a card to open it.</p>
       <div class="sticky-filters">
         <input class="input" id="c-search" type="search" placeholder="Search concepts…" value="${U.esc(filter.q)}" aria-label="Search concepts">
         <div class="chips" style="margin-top:8px">

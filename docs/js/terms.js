@@ -11,7 +11,7 @@ window.Terms = (() => {
     const mods = Object.keys(U.MODULES);
     root.innerHTML = `
       <h1>Terms</h1>
-      <p class="muted">${terms.length} terms from the five module glossaries. Terms defined in more than one module show each definition.</p>
+      <p class="muted">${terms.length} terms from the five module glossaries of the Architect – Professional course. Terms defined in more than one module show each definition.</p>
       <div class="sticky-filters">
         <input class="input" id="t-search" type="search" placeholder="Search terms and definitions…" value="${U.esc(filter.q)}" aria-label="Search terms">
         <div class="chips" style="margin-top:8px">
