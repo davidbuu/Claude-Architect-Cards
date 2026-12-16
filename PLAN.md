@@ -126,6 +126,13 @@ Correct answers are spread evenly (25 × A/B/C/D) so there's no position bias ev
 5. Progress: localStorage stats per module, "only questions I last got wrong", reset.
 6. Keyboard shortcuts (1–4 / A–D, Enter), optional "Report a problem" link (set `repoUrl`).
 
+**Version 2 – one Practice tab for two certifications**
+- The Quiz tab became **Practice** (`#/practice`; the old `#/quiz` link redirects). A switch picks the certification: *Architect – Professional* (existing 100 questions) or *Developer – Foundations* (CCDV-F, two full-length mock exams contributed as `docs/data/exams.js`, 70 questions each, no overlap).
+- Each certification offers **mock exams** and a **custom quiz**. Architect gets a generated 70-question mock (a new draw each time, weighted by module: 23/18/14/9/6, 105 min). Developer has mock exams A and B (120 min, some select-two questions). The custom quiz keeps the old filters, with domains in place of modules for Developer.
+- One engine (`docs/js/practice.js`) for both: timed exam or practice mode, select-n questions, question navigator with flags, score per module/domain (and difficulty), review of missed or all questions, "practise the missed" retry. Both banks are converted on load into one shape, so the data files keep their own formats.
+- Progress per question is shared by the custom quiz and the mocks. Architect question IDs are unchanged, so saved progress and old settings carry over. One attempt is saved in localStorage (`Store.getAttempt/setAttempt`); "Save and exit" or a reload pauses the clock, switching tabs does not.
+- Concepts and Terms still cover Architect only.
+
 **Next candidates**
 - Add the course's original checkpoint questions, tagged "from the course".
 - Link terms inside question explanations to the glossary.

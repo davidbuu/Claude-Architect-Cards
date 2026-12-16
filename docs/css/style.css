@@ -69,7 +69,7 @@ main.container { padding-top: 20px; padding-bottom: 40px; outline: none; }
 @media (max-width: 480px) {
   .brand { display: none; }
   .tabs { margin-left: 0; flex: 1; }
-  .tabs a { flex: 1; text-align: center; padding: 6px 4px; }
+  .tabs a { flex: auto; text-align: center; padding: 6px 4px; font-size: .88rem; white-space: nowrap; }
 }
 
 /* Cards and controls */
@@ -103,7 +103,8 @@ main.container { padding-top: 20px; padding-bottom: 40px; outline: none; }
 /* Quiz */
 .progress { height: 6px; background: var(--surface-2); border-radius: 999px; overflow: hidden; margin: 6px 0 16px; }
 .progress > span { display: block; height: 100%; background: var(--accent); transition: width .2s; }
-.q-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: .9rem; color: var(--muted); }
+.q-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; font-size: .9rem; color: var(--muted); }
+.q-head .btn { white-space: nowrap; }
 .question { font-size: 1.1rem; font-weight: 600; margin: 4px 0 14px; }
 .options { display: grid; gap: 8px; }
 .option { display: flex; gap: 10px; align-items: flex-start; text-align: left; width: 100%; border: 1px solid var(--border); background: var(--surface); color: var(--text); padding: 12px 14px; border-radius: 10px; cursor: pointer; font: inherit; }
@@ -124,12 +125,37 @@ main.container { padding-top: 20px; padding-bottom: 40px; outline: none; }
 .score { font-size: 2.5rem; font-weight: 800; line-height: 1; }
 .stat-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
 .stat-table th, .stat-table td { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--border); }
-.stat-table td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.stat-table td.num, .stat-table th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .bar { height: 6px; background: var(--surface-2); border-radius: 999px; overflow: hidden; min-width: 60px; }
 .bar > span { display: block; height: 100%; background: var(--accent); }
 .review-item { border-top: 1px solid var(--border); padding: 12px 0; }
 .review-item:first-child { border-top: 0; }
 .review-item .ans { margin: 4px 0; }
+
+/* Mock exams */
+.resume { border-left: 4px solid var(--accent); }
+.cert-switch { margin-bottom: 12px; }
+.mock-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 14px; }
+.mock-grid h3 { margin: 0 0 4px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; margin: 10px 0 0; }
+.facts > div { display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; }
+.badge.multi-badge { color: var(--medium); }
+.option.multi .key { border-radius: 6px; }
+.qnav { display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); gap: 6px; }
+.qnav button { position: relative; border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 8px; padding: 6px 0; font: inherit; font-size: .85rem; font-variant-numeric: tabular-nums; cursor: pointer; }
+.qnav button.done { background: var(--accent-soft); border-color: var(--accent); }
+.qnav button.cur { outline: 2px solid var(--accent); outline-offset: 1px; }
+.qnav button.flag::after { content: ""; position: absolute; top: 3px; right: 3px; width: 7px; height: 7px; border-radius: 50%; background: var(--medium); }
+.qnav button.ok { border-color: var(--ok); color: var(--ok); background: var(--ok-soft); }
+.qnav button.no { border-color: var(--bad); color: var(--bad); background: var(--bad-soft); }
+.bar.low > span { background: var(--bad); }
+.tag { font-size: .75rem; font-weight: 700; margin-left: 6px; }
+.tag.ok { color: var(--ok); }
+.tag.bad { color: var(--bad); }
+.review-opts { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 4px; }
+.review-opts li { padding: 6px 10px; border: 1px solid var(--border); border-radius: 8px; font-size: .95rem; }
+.review-opts li.c { border-color: var(--ok); background: var(--ok-soft); }
+.review-opts li.p { border-color: var(--bad); background: var(--bad-soft); }
 
 /* Concepts */
 details.concept { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 10px; box-shadow: var(--shadow); }
